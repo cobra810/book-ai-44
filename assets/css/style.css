@@ -322,6 +322,40 @@ main {
   color: var(--text-light);
 }
 
+/* Brand link colour in content (forms, policy, pages) — avoids the browser default blue */
+a {
+  color: var(--accent-primary);
+}
+
+a:hover,
+a:focus {
+  color: var(--accent-terracotta);
+}
+
+/* Footer links: light on the dark bar, accent on hover */
+.footer a {
+  color: var(--text-light);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.footer a:hover,
+.footer a:focus {
+  color: var(--accent-primary);
+  text-decoration: underline;
+}
+
+/* Form consent / policy link follows the brand, not the default blue */
+.form-check-label a {
+  color: var(--accent-primary);
+  text-decoration: underline;
+}
+
+.form-check-label a:hover,
+.form-check-label a:focus {
+  color: var(--accent-terracotta);
+}
+
 /* Buy Now Page */
 .buy-section {
   padding-top: 30px;
