@@ -1,18 +1,13 @@
 /* Root Colour Variables */
-/* ============================================
-   ZMIENNE KOLORÓW (jedno miejsce na cały projekt)
-   Zmieniasz wartość tutaj => zmienia się na WSZYSTKICH stronach.
-   Użycie w kodzie: background: var(--bg-main);
-   ============================================ */
 :root {
-  --bg-main: #ECEAE4;          /* Główne tło strony (jasny beż) */
-  --bg-card-light: #f7f5f0;    /* Tło kart / jaśniejsze boksy */
-  --dark-primary: #2B2B2B;     /* Ciemny tekst i navbar */
-  --accent-primary: #A55A38;   /* Główny akcent (brąz) - nagłówki, linki */
-  --accent-secondary: #ab6a4c; /* Drugi akcent (jaśniejszy brąz) - sekcje */
-  --accent-terracotta: #a36646;/* Akcent terakota - ikony, hover */
-  --text-light: #ffffff;       /* Biały tekst na ciemnym tle */
-  --text-muted: #8a8a8a;       /* Wyciszony szary tekst */
+  --bg-main: #ECEAE4;
+  --bg-card-light: #f7f5f0;
+  --dark-primary: #2B2B2B;
+  --accent-primary: #A55A38;
+  --accent-secondary: #ab6a4c;
+  --accent-terracotta: #a36646;
+  --text-light: #ffffff;
+  --text-muted: #8a8a8a;
 }
 
 html,
@@ -32,12 +27,12 @@ body {
   }
 }
 
-/* Policy page Policy Notice Padding */
+/* Policy Notice Padding */
 .notice-end {
   padding-bottom: 20px;
 }
 
-/* index pages Navbar */
+/* Navbar */
 .navbar {
   --bs-navbar-color: var(--text-light);
   --bs-navbar-brand-color: var(--text-light);
@@ -47,7 +42,7 @@ body {
   background: var(--dark-primary);
 }
 
-/* index pages Brand Logo */
+/* Brand Logo */
 .navbar-brand,
 .navbar-brand:hover,
 .navbar-brand:focus {
@@ -88,14 +83,14 @@ main {
   max-width: 520px;
 }
 
-/* index pages Carousel Images */
+/* Carousel Images */
 .carousel-item img {
   width: 100%;
   aspect-ratio: 4 / 3;
   object-fit: cover;
 }
 
-/* index pages Rounded Corners for Carousel */
+/* Rounded Corners for Carousel */
 .nice-rogi {
   border-radius: 12px;
   overflow: hidden;
@@ -127,7 +122,7 @@ main {
   padding-bottom: 12px;
 }
 
-/* index pages Features Section section 1 under main content */
+/* Features Section */
 .features {
   background: var(--accent-secondary);
   color: var(--text-light);
@@ -152,7 +147,7 @@ main {
   opacity: 0.9;
 }
 
-/* index pages Benefits Section, section 2 - with dark background */
+/* Benefits Section */
 .benefits {
   background: var(--dark-primary);
   color: var(--text-light);
@@ -204,7 +199,7 @@ main {
   line-height: 1.7;
 }
 
-/* index pages Fit Section, Section 3 */
+/* Fit Section */
 .fit {
   background: var(--bg-main);
   color: var(--dark-primary);
@@ -254,7 +249,7 @@ main {
   line-height: 1.6;
 }
 
-/* index pages Reviews Section, section 4 */
+/* Reader Reviews Section */
 .reviews {
   background: var(--bg-main);
   padding: 60px 0 120px;
@@ -307,7 +302,7 @@ main {
   margin: 0;
 }
 
-/* index pages Card Hover Lift Effect */
+/* Card Hover Lift Effect */
 .jump-box {
   transition: transform 0.3s ease;
 }
@@ -332,7 +327,7 @@ a:focus {
   color: var(--accent-terracotta);
 }
 
-/* Footer links: light on the dark bar, accent on hover */
+/* Footer links: light on the dark bar, accent on hover (like the navbar) */
 .footer a {
   color: var(--text-light);
   text-decoration: none;
@@ -361,7 +356,7 @@ a:focus {
   padding-top: 30px;
 }
 
-/* About Book Page ABOUT BOOK*/
+/* About Book Page */
 .custom-block {
   padding-top: 24px;
   padding-bottom: 24px;
@@ -379,7 +374,7 @@ a:focus {
   overflow: hidden;
 }
 
-/* about book page Zoom Effect for Book Images */
+/* Subtle Zoom Effect for Book Images */
 .book-zoom {
   transition: transform 0.4s ease;
   cursor: pointer;
@@ -389,7 +384,7 @@ a:focus {
   transform: scale(1.06);
 }
 
-/* About book page Bottom Feature Cards */
+/* Bottom Feature Cards */
 .custom-feature-card {
   background-color: var(--bg-card-light);
   border: 1px solid rgba(163, 102, 70, 0.2);
@@ -419,11 +414,4 @@ a:focus {
 .custom-feature-card:hover .icon-wrapper {
   background-color: var(--accent-terracotta);
   color: var(--text-light);
-}
-
-@media (min-width: 768px) and (max-width: 991.98px) {
-  .hero .col-md-6 {
-    flex: 0 0 100%;
-    max-width: 100%;
-  }
 }
